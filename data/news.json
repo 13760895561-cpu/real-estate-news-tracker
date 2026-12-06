@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-06T03:52:58.271Z",
+  "generatedAt": "2026-12-06T13:14:15.033Z",
   "lookbackDays": 45,
   "stats": {
     "total": 900,
-    "today": 0,
+    "today": 7,
     "bySource": {
-      "财联社": 63,
-      "巨潮": 92,
-      "香港交易所": 78,
-      "观点网": 667
+      "观点网": 672,
+      "财联社": 59,
+      "巨潮": 91,
+      "香港交易所": 78
     },
     "bySection": {
-      "company": 380,
-      "industry": 520
+      "industry": 523,
+      "company": 377
     }
   },
   "sources": [
@@ -21,7 +21,7 @@
       "name": "巨潮",
       "status": "ok",
       "itemCount": 18,
-      "lastFetchedAt": "2026-12-06T03:53:01.769Z",
+      "lastFetchedAt": "2026-12-06T13:14:18.802Z",
       "error": ""
     },
     {
@@ -29,7 +29,7 @@
       "name": "巨潮",
       "status": "ok",
       "itemCount": 27,
-      "lastFetchedAt": "2026-12-06T03:53:02.426Z",
+      "lastFetchedAt": "2026-12-06T13:14:19.331Z",
       "error": ""
     },
     {
@@ -37,7 +37,7 @@
       "name": "巨潮",
       "status": "ok",
       "itemCount": 8,
-      "lastFetchedAt": "2026-12-06T03:53:03.074Z",
+      "lastFetchedAt": "2026-12-06T13:14:20.724Z",
       "error": ""
     },
     {
@@ -45,7 +45,7 @@
       "name": "巨潮",
       "status": "ok",
       "itemCount": 6,
-      "lastFetchedAt": "2026-12-06T03:53:04.790Z",
+      "lastFetchedAt": "2026-12-06T13:14:21.281Z",
       "error": ""
     },
     {
@@ -53,7 +53,7 @@
       "name": "巨潮",
       "status": "ok",
       "itemCount": 18,
-      "lastFetchedAt": "2026-12-06T03:53:05.301Z",
+      "lastFetchedAt": "2026-12-06T13:14:23.206Z",
       "error": ""
     },
     {
@@ -61,7 +61,7 @@
       "name": "巨潮",
       "status": "ok",
       "itemCount": 8,
-      "lastFetchedAt": "2026-12-06T03:53:05.855Z",
+      "lastFetchedAt": "2026-12-06T13:14:25.139Z",
       "error": ""
     },
     {
@@ -69,7 +69,7 @@
       "name": "巨潮",
       "status": "ok",
       "itemCount": 3,
-      "lastFetchedAt": "2026-12-06T03:53:06.503Z",
+      "lastFetchedAt": "2026-12-06T13:14:25.861Z",
       "error": ""
     },
     {
@@ -77,7 +77,7 @@
       "name": "香港交易所",
       "status": "ok",
       "itemCount": 4,
-      "lastFetchedAt": "2026-12-06T03:53:10.590Z",
+      "lastFetchedAt": "2026-12-06T13:14:30.002Z",
       "error": ""
     },
     {
@@ -85,7 +85,7 @@
       "name": "香港交易所",
       "status": "ok",
       "itemCount": 12,
-      "lastFetchedAt": "2026-12-06T03:53:14.048Z",
+      "lastFetchedAt": "2026-12-06T13:14:33.511Z",
       "error": ""
     },
     {
@@ -93,7 +93,7 @@
       "name": "香港交易所",
       "status": "ok",
       "itemCount": 6,
-      "lastFetchedAt": "2026-12-06T03:53:16.557Z",
+      "lastFetchedAt": "2026-12-06T13:14:36.004Z",
       "error": ""
     },
     {
@@ -101,7 +101,7 @@
       "name": "香港交易所",
       "status": "ok",
       "itemCount": 9,
-      "lastFetchedAt": "2026-12-06T03:53:20.054Z",
+      "lastFetchedAt": "2026-12-06T13:14:39.787Z",
       "error": ""
     },
     {
@@ -109,7 +109,7 @@
       "name": "香港交易所",
       "status": "ok",
       "itemCount": 2,
-      "lastFetchedAt": "2026-12-06T03:53:22.524Z",
+      "lastFetchedAt": "2026-12-06T13:14:41.320Z",
       "error": ""
     },
     {
@@ -117,7 +117,7 @@
       "name": "香港交易所",
       "status": "ok",
       "itemCount": 21,
-      "lastFetchedAt": "2026-12-06T03:53:24.985Z",
+      "lastFetchedAt": "2026-12-06T13:14:42.839Z",
       "error": ""
     },
     {
@@ -125,7 +125,7 @@
       "name": "香港交易所",
       "status": "ok",
       "itemCount": 11,
-      "lastFetchedAt": "2026-12-06T03:53:27.446Z",
+      "lastFetchedAt": "2026-12-06T13:14:45.401Z",
       "error": ""
     },
     {
@@ -133,7 +133,7 @@
       "name": "香港交易所",
       "status": "ok",
       "itemCount": 3,
-      "lastFetchedAt": "2026-12-06T03:53:30.941Z",
+      "lastFetchedAt": "2026-12-06T13:14:48.905Z",
       "error": ""
     },
     {
@@ -141,31 +141,15 @@
       "name": "香港交易所",
       "status": "ok",
       "itemCount": 6,
-      "lastFetchedAt": "2026-12-06T03:53:34.437Z",
+      "lastFetchedAt": "2026-12-06T13:14:50.487Z",
       "error": ""
-    },
-    {
-      "id": "guandian-rss-2",
-      "name": "观点网",
-      "status": "error",
-      "itemCount": 0,
-      "lastFetchedAt": "2026-12-06T03:53:34.733Z",
-      "error": "Status code 403"
     },
     {
       "id": "cls-rss-1",
       "name": "财联社",
       "status": "error",
       "itemCount": 0,
-      "lastFetchedAt": "2026-12-06T03:53:34.736Z",
-      "error": "Status code 403"
-    },
-    {
-      "id": "cls-rss-2",
-      "name": "财联社",
-      "status": "error",
-      "itemCount": 0,
-      "lastFetchedAt": "2026-12-06T03:53:34.738Z",
+      "lastFetchedAt": "2026-12-06T13:14:50.718Z",
       "error": "Status code 403"
     },
     {
@@ -173,7 +157,23 @@
       "name": "观点网",
       "status": "error",
       "itemCount": 0,
-      "lastFetchedAt": "2026-12-06T03:53:34.747Z",
+      "lastFetchedAt": "2026-12-06T13:14:50.720Z",
+      "error": "Status code 403"
+    },
+    {
+      "id": "guandian-rss-2",
+      "name": "观点网",
+      "status": "error",
+      "itemCount": 0,
+      "lastFetchedAt": "2026-12-06T13:14:50.726Z",
+      "error": "Status code 403"
+    },
+    {
+      "id": "cls-rss-2",
+      "name": "财联社",
+      "status": "error",
+      "itemCount": 0,
+      "lastFetchedAt": "2026-12-06T13:14:50.733Z",
       "error": "Status code 403"
     },
     {
@@ -181,7 +181,7 @@
       "name": "香港交易所",
       "status": "ok",
       "itemCount": 0,
-      "lastFetchedAt": "2026-12-06T03:53:36.506Z",
+      "lastFetchedAt": "2026-12-06T13:14:52.377Z",
       "error": ""
     },
     {
@@ -189,7 +189,7 @@
       "name": "财联社",
       "status": "ok",
       "itemCount": 0,
-      "lastFetchedAt": "2026-12-06T03:53:37.730Z",
+      "lastFetchedAt": "2026-12-06T13:14:53.916Z",
       "error": ""
     },
     {
@@ -197,15 +197,15 @@
       "name": "财联社",
       "status": "ok",
       "itemCount": 0,
-      "lastFetchedAt": "2026-12-06T03:53:37.958Z",
+      "lastFetchedAt": "2026-12-06T13:14:54.177Z",
       "error": ""
     },
     {
       "id": "guandian-html-real-estate",
       "name": "观点网",
       "status": "ok",
-      "itemCount": 9,
-      "lastFetchedAt": "2026-12-06T03:53:38.359Z",
+      "itemCount": 11,
+      "lastFetchedAt": "2026-12-06T13:14:54.708Z",
       "error": ""
     },
     {
@@ -213,7 +213,7 @@
       "name": "观点网",
       "status": "ok",
       "itemCount": 1,
-      "lastFetchedAt": "2026-12-06T03:53:38.731Z",
+      "lastFetchedAt": "2026-12-06T13:14:55.094Z",
       "error": ""
     },
     {
@@ -221,7 +221,7 @@
       "name": "观点网",
       "status": "ok",
       "itemCount": 5,
-      "lastFetchedAt": "2026-12-06T03:53:39.117Z",
+      "lastFetchedAt": "2026-12-06T13:14:55.511Z",
       "error": ""
     }
   ],
@@ -243,6 +243,125 @@
     "金地集团"
   ],
   "items": [
+    {
+      "id": "508e065bbc7590f88b99b42f",
+      "section": "industry",
+      "topic": "行业趋势",
+      "topicUrl": "https://www.guandian.cn/",
+      "title": "恒都集团1060万港元收购香港汇翠台住宅连天台物业",
+      "summary": "",
+      "url": "https://www.guandian.cn/article/20261206/638164.html",
+      "sourceId": "guandian-html-real-estate",
+      "sourceName": "观点网",
+      "sourceHome": "https://www.guandian.cn/",
+      "publishedAt": "2026-12-05T16:00:00.000Z",
+      "entities": [],
+      "firstSeenAt": "2026-12-06T13:14:15.033Z",
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
+    },
+    {
+      "id": "93c5ea342fcc723a4160e11b",
+      "section": "industry",
+      "topic": "销售/均价",
+      "topicUrl": "https://www.guandian.cn/",
+      "title": "泸州出台商品住房销售新政：优先推行现房销售，定金封闭管理",
+      "summary": "",
+      "url": "https://www.guandian.cn/article/20261206/638159.html",
+      "sourceId": "guandian-html-real-estate",
+      "sourceName": "观点网",
+      "sourceHome": "https://www.guandian.cn/",
+      "publishedAt": "2026-12-05T16:00:00.000Z",
+      "entities": [],
+      "firstSeenAt": "2026-12-06T13:14:15.033Z",
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
+    },
+    {
+      "id": "7eac35ee50a4b626d7002cdd",
+      "section": "industry",
+      "topic": "销售/均价",
+      "topicUrl": "https://www.guandian.cn/",
+      "title": "中原地产：香港10大屋苑周末成交10宗 创14周新高",
+      "summary": "",
+      "url": "https://www.guandian.cn/article/20261206/638147.html",
+      "sourceId": "guandian-html-real-estate",
+      "sourceName": "观点网",
+      "sourceHome": "https://www.guandian.cn/",
+      "publishedAt": "2026-12-05T16:00:00.000Z",
+      "entities": [],
+      "firstSeenAt": "2026-12-06T13:14:15.033Z",
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
+    },
+    {
+      "id": "2e0b5e30671bf363567b6f2d",
+      "section": "industry",
+      "topic": "中央政策",
+      "topicUrl": "https://www.guandian.cn/",
+      "title": "内蒙古乌海住房公积金缴存基数下限12月起由2380元调至2500元",
+      "summary": "",
+      "url": "https://www.guandian.cn/article/20261206/638124.html",
+      "sourceId": "guandian-html-real-estate",
+      "sourceName": "观点网",
+      "sourceHome": "https://www.guandian.cn/",
+      "publishedAt": "2026-12-05T16:00:00.000Z",
+      "entities": [],
+      "firstSeenAt": "2026-12-06T13:14:15.033Z",
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
+    },
+    {
+      "id": "6d49529727c0d6ca3f833a10",
+      "section": "industry",
+      "topic": "行业趋势",
+      "topicUrl": "https://www.guandian.cn/",
+      "title": "义乌德贸家园19幢高层住宅通电亮灯 即将进入交付阶段",
+      "summary": "",
+      "url": "https://www.guandian.cn/article/20261206/638122.html",
+      "sourceId": "guandian-html-real-estate",
+      "sourceName": "观点网",
+      "sourceHome": "https://www.guandian.cn/",
+      "publishedAt": "2026-12-05T16:00:00.000Z",
+      "entities": [],
+      "firstSeenAt": "2026-12-06T13:14:15.033Z",
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
+    },
+    {
+      "id": "344175ba015bbff2eac2dbae",
+      "section": "industry",
+      "topic": "销售/均价",
+      "topicUrl": "https://www.guandian.cn/",
+      "title": "上海南大新房年成交超3300套 商业项目拟2027年开业",
+      "summary": "",
+      "url": "https://www.guandian.cn/article/20261206/638119.html",
+      "sourceId": "guandian-html-real-estate",
+      "sourceName": "观点网",
+      "sourceHome": "https://www.guandian.cn/",
+      "publishedAt": "2026-12-05T16:00:00.000Z",
+      "entities": [],
+      "firstSeenAt": "2026-12-06T13:14:15.033Z",
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
+    },
+    {
+      "id": "c5d5e19a5709cb0f692d718c",
+      "section": "industry",
+      "topic": "销售/均价",
+      "topicUrl": "https://www.guandian.cn/",
+      "title": "静安·中兴府首开销售近8亿元 推出122套住宅房源",
+      "summary": "",
+      "url": "https://www.guandian.cn/article/20261206/638118.html",
+      "sourceId": "guandian-html-real-estate",
+      "sourceName": "观点网",
+      "sourceHome": "https://www.guandian.cn/",
+      "publishedAt": "2026-12-05T16:00:00.000Z",
+      "entities": [],
+      "firstSeenAt": "2026-12-06T13:14:15.033Z",
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
+    },
     {
       "id": "cd761545a46af8f98a52eb5c",
       "section": "company",
@@ -297,8 +416,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "5f9d923282222d62c0c0ee61",
@@ -316,8 +435,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "ed814d7211b57cb2db8445ca",
@@ -335,8 +454,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "c9e8eb9bca2fc557e079ef47",
@@ -354,8 +473,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "824a1d223cbfa97116e7743b",
@@ -373,8 +492,8 @@
         "绿地控股"
       ],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "82473c05f0e78ffd53c5519d",
@@ -392,8 +511,8 @@
         "绿城中国"
       ],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "2d5e1d31bcbae7fcd542a17e",
@@ -411,8 +530,8 @@
         "绿城中国"
       ],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "20afbaff04751b960a0dc123",
@@ -430,8 +549,8 @@
         "中国海外发展"
       ],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "d14b3717209da9b1b3581577",
@@ -449,8 +568,8 @@
         "中国海外发展"
       ],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "5d8c46be8874864bb0d23460",
@@ -572,8 +691,8 @@
       "publishedAt": "2026-12-03T16:00:00.000Z",
       "entities": [],
       "firstSeenAt": "2026-12-04T07:46:29.456Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "dc0f08d54e12a460ac62cab9",
@@ -589,8 +708,8 @@
       "publishedAt": "2026-12-03T16:00:00.000Z",
       "entities": [],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "1536a3413f62565f1b138b10",
@@ -608,8 +727,8 @@
         "绿城中国"
       ],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "ba6280547d88d80ce0a18e05",
@@ -625,8 +744,8 @@
       "publishedAt": "2026-12-03T16:00:00.000Z",
       "entities": [],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "4b9f0941807cc390b23b8410",
@@ -735,8 +854,8 @@
         "绿城中国"
       ],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "89f15df3fe84b2eb61783f39",
@@ -754,8 +873,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-12-04T16:52:53.642Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "573de58ebcfc15febcb28e2c",
@@ -807,8 +926,8 @@
         "越秀地产"
       ],
       "firstSeenAt": "2026-12-03T11:17:51.080Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "ca554db59eb68e85f937445e",
@@ -826,8 +945,8 @@
         "中国海外发展"
       ],
       "firstSeenAt": "2026-12-03T11:17:51.080Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "843546c03c203ba4fe42238a",
@@ -845,8 +964,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-12-03T11:17:51.080Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "b712190ab59385df35558562",
@@ -864,8 +983,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-12-03T11:17:51.080Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "9d252486c2651c6e1d20f033",
@@ -1061,8 +1180,8 @@
       "publishedAt": "2026-12-02T16:00:00.000Z",
       "entities": [],
       "firstSeenAt": "2026-12-04T07:46:29.456Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "7681fd9067fcda399a301ed6",
@@ -1080,8 +1199,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-12-03T11:17:51.080Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "646f5f1108e5bc1834ca51bd",
@@ -1099,8 +1218,8 @@
         "华润置地"
       ],
       "firstSeenAt": "2026-12-03T11:17:51.080Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "4786988b269c59bd62274661",
@@ -1201,8 +1320,8 @@
       "publishedAt": "2026-12-01T16:00:00.000Z",
       "entities": [],
       "firstSeenAt": "2026-12-03T11:17:51.080Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "d206c62765d8a29d92121549",
@@ -1218,8 +1337,8 @@
       "publishedAt": "2026-12-01T16:00:00.000Z",
       "entities": [],
       "firstSeenAt": "2026-12-03T11:17:51.080Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "8721dbc61faeeb0c7a7d5423",
@@ -1252,8 +1371,8 @@
       "publishedAt": "2026-12-01T16:00:00.000Z",
       "entities": [],
       "firstSeenAt": "2026-12-03T11:17:51.080Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "2f917400ce1dc0b216ac801a",
@@ -1271,8 +1390,8 @@
         "建发房产"
       ],
       "firstSeenAt": "2026-12-02T08:46:53.912Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "c0397bc58b555b5a4047434b",
@@ -1324,8 +1443,8 @@
         "中国海外发展"
       ],
       "firstSeenAt": "2026-12-01T10:41:04.103Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "7ac1895ef0e2e821b7edc623",
@@ -1343,8 +1462,8 @@
         "保利置业"
       ],
       "firstSeenAt": "2026-12-01T10:41:04.103Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "b111edb512f6b4488ac9084b",
@@ -1362,8 +1481,8 @@
         "越秀地产"
       ],
       "firstSeenAt": "2026-12-01T10:41:04.103Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "94cfaa84f35bcc60cc25011b",
@@ -1381,8 +1500,8 @@
         "龙湖集团"
       ],
       "firstSeenAt": "2026-12-01T10:41:04.103Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "5909e37d10a1b0071ae78bf2",
@@ -1400,8 +1519,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-11-30T21:13:29.330Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "30c30d9bea148783220ad92c",
@@ -1538,8 +1657,8 @@
         "越秀地产"
       ],
       "firstSeenAt": "2026-11-30T21:13:29.330Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "bda2250c3373a38a20b1bab2",
@@ -1557,8 +1676,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-11-30T21:13:29.330Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "20542c9bae1107641c713843",
@@ -1576,8 +1695,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-30T21:13:29.330Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "5190cc86852a6c0676ea305b",
@@ -1917,8 +2036,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-11-27T18:08:07.438Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "dd617f4a102e634ef39fea54",
@@ -1936,8 +2055,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-11-26T23:43:31.353Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "09da70ac73242b5572a14ecf",
@@ -1955,8 +2074,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-26T23:43:31.353Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "c36139f016a55b0d1497d65a",
@@ -1974,8 +2093,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-26T23:43:31.353Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "7ade68fe231ebd37ef6d8e6d",
@@ -1993,8 +2112,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-26T23:43:31.353Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "11e72007412259214daf7537",
@@ -2224,8 +2343,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-26T14:58:43.592Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "5fa3fc24e1f6d4f7ea78dd0c",
@@ -2243,8 +2362,8 @@
         "保利置业"
       ],
       "firstSeenAt": "2026-11-26T14:58:43.592Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "aaa4a3ed10122d02e058ec24",
@@ -2262,8 +2381,8 @@
         "中国海外发展"
       ],
       "firstSeenAt": "2026-11-26T14:58:43.592Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "e87ab1201792ee872f29d8a4",
@@ -2319,8 +2438,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-11-25T22:23:56.890Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "9db0ebdb5f31942889365a9f",
@@ -2338,8 +2457,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-11-25T22:23:56.890Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "5efe286b2154fd9fe064aa6e",
@@ -2357,8 +2476,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-11-25T22:23:56.890Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "62e7453fabe6ba6a94aa69f9",
@@ -2376,8 +2495,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-11-25T22:23:56.890Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "306af45a7ba199bed4233815",
@@ -2395,8 +2514,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-11-25T22:23:56.890Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "302715c7595090d6cf4b913a",
@@ -2724,8 +2843,8 @@
         "华润置地"
       ],
       "firstSeenAt": "2026-11-25T22:23:56.890Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "48e9ad893f45137c3a9475f8",
@@ -2743,8 +2862,8 @@
         "华润置地"
       ],
       "firstSeenAt": "2026-11-25T22:23:56.890Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "78b3bf81c104e4e2ec66c66e",
@@ -2762,8 +2881,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-25T12:35:33.015Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "dd7741468fc8564bb201edb6",
@@ -2817,8 +2936,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-11-24T17:29:47.729Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "2eceefdf0ddfb49dad29e8e9",
@@ -2836,8 +2955,8 @@
         "滨江集团"
       ],
       "firstSeenAt": "2026-11-24T17:29:47.729Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "c470c9dfa28de3a77e3b82fa",
@@ -2855,8 +2974,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-11-24T17:29:47.729Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "5186598540407355181d8f49",
@@ -2874,8 +2993,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-11-24T17:29:47.729Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "e019099c1406345b368c924e",
@@ -2893,8 +3012,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-11-24T17:29:47.729Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "1daa65a6b2393aab71d6b507",
@@ -2912,8 +3031,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-11-24T17:29:47.729Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "c49d7aa4be455d69dcec3e0a",
@@ -2931,8 +3050,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-11-24T17:29:47.729Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "065d13b29021b595d0caad4c",
@@ -3215,8 +3334,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-24T17:29:47.729Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "06d2db403e7e9e057c86f4ba",
@@ -3234,8 +3353,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-11-24T17:29:47.729Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "4972c43115c92626bd2504f4",
@@ -3253,8 +3372,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-24T17:29:47.729Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "795700092e64910b69d92e1b",
@@ -3649,8 +3768,8 @@
         "越秀地产"
       ],
       "firstSeenAt": "2026-11-23T21:12:47.696Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "8525973d187bba12f1d68e58",
@@ -3668,8 +3787,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-23T21:12:47.696Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "e548ef3bb400945c5f674cd4",
@@ -3687,8 +3806,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-23T21:12:47.696Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "0082eb1abe830faa8a35756c",
@@ -3706,8 +3825,8 @@
         "中国海外发展"
       ],
       "firstSeenAt": "2026-11-23T21:12:47.696Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "d95606516e18a3f15d4a387b",
@@ -4183,8 +4302,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-20T19:58:40.468Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "9f18c1f27880a5e70e70c3a4",
@@ -4202,8 +4321,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-20T11:20:59.137Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "a99fedd6cefda0d3eb7acd8a",
@@ -4221,8 +4340,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-20T11:20:59.137Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "7bbb267cb19bc8b2109f9133",
@@ -4240,8 +4359,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-20T11:20:59.137Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "225939cc99cde19019bedb6d",
@@ -4259,8 +4378,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-20T11:20:59.137Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "506df7377e6627248a7e9266",
@@ -4278,8 +4397,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-11-19T21:22:52.528Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "9244d2064a6fcca44dc7a6b9",
@@ -4297,8 +4416,8 @@
         "金地集团"
       ],
       "firstSeenAt": "2026-11-19T21:22:52.528Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "9bf2345bfaa69bbe12a95b71",
@@ -4698,8 +4817,8 @@
         "越秀地产"
       ],
       "firstSeenAt": "2026-11-19T12:50:27.821Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "e1a58d324303af6876f8d8a2",
@@ -4717,8 +4836,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-11-19T12:50:27.821Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "e5c3053ce5b0b4834fba10e0",
@@ -5050,8 +5169,8 @@
         "滨江集团"
       ],
       "firstSeenAt": "2026-11-17T21:43:47.539Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "6cead4922588b094f01680e9",
@@ -5744,8 +5863,8 @@
         "越秀地产"
       ],
       "firstSeenAt": "2026-11-16T20:17:45.330Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "7ff0af57cf615fea7b82e7e5",
@@ -6164,8 +6283,8 @@
         "绿地控股"
       ],
       "firstSeenAt": "2026-11-13T16:07:56.081Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "72ee2331c71371e6cef63d31",
@@ -6259,8 +6378,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-11-12T18:08:36.435Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "734563caf853e02c5cf01738",
@@ -6278,8 +6397,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-11-12T18:08:36.435Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "e26bf4dd44320edb957ddf8c",
@@ -6297,8 +6416,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-11-12T18:08:36.435Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "ab2ea503f2be276e86afcf59",
@@ -6316,8 +6435,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-12T18:08:36.435Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "3135aa6dce15cd8d256c3b97",
@@ -6335,8 +6454,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-11-12T18:08:36.435Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "52299426d1d9a601fdebd4ad",
@@ -6706,8 +6825,8 @@
         "华润置地"
       ],
       "firstSeenAt": "2026-11-12T18:08:36.435Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "9689b1bca5f140d09932cfe3",
@@ -6725,8 +6844,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-12T18:08:36.435Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "0a07ca40981361d050773966",
@@ -6761,8 +6880,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-11-11T18:35:48.213Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "b2a47df7f38fa295845ab9fb",
@@ -6780,8 +6899,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-11-11T18:35:48.213Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "1caec88f56607fea64d242dd",
@@ -7100,8 +7219,8 @@
         "越秀地产"
       ],
       "firstSeenAt": "2026-11-11T18:35:48.213Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "96a39d98d96427f35ff85cd5",
@@ -7119,8 +7238,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-11T18:35:48.213Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "b6f3595e823003bd975a7499",
@@ -7206,8 +7325,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-11-10T16:58:07.574Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "95695d7afeaa9e770794cd7f",
@@ -7225,8 +7344,8 @@
         "金地集团"
       ],
       "firstSeenAt": "2026-11-10T16:58:07.574Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "80f592446d7d993ca69a9925",
@@ -8025,8 +8144,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-24T17:29:47.729Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "129efa44ef66542073bb449a",
@@ -8044,8 +8163,8 @@
         "越秀地产"
       ],
       "firstSeenAt": "2026-11-09T16:00:06.655Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "d8306c149bb3e62a0e97d0e5",
@@ -8589,8 +8708,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-06T17:23:50.819Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "22531875d08a965cd203a9b8",
@@ -8665,8 +8784,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-06T17:23:50.819Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "f4f4a222b4800195b23f64c5",
@@ -8684,8 +8803,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-06T17:23:50.819Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "41e9b245bd6160eedf590069",
@@ -8703,8 +8822,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-06T17:23:50.819Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "b95d3d4f9c3f2ec478aea535",
@@ -8722,8 +8841,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-06T17:23:50.819Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "3bf0e1a066f6003392b488d5",
@@ -8741,8 +8860,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-06T17:23:50.819Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "67b1367925ada4bbf7d00ef9",
@@ -8760,8 +8879,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-06T17:23:50.819Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "331b12211280e41c55b01fe1",
@@ -8779,8 +8898,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-06T17:23:50.819Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "7f4491fbcda762f25a9f52e9",
@@ -8798,8 +8917,8 @@
         "龙湖集团"
       ],
       "firstSeenAt": "2026-11-06T17:23:50.819Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "934d8187330164de3703b68e",
@@ -8817,8 +8936,8 @@
         "越秀地产"
       ],
       "firstSeenAt": "2026-11-06T17:23:50.819Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "001c7b2908ed4f5551bf71a4",
@@ -8836,8 +8955,8 @@
         "保利置业"
       ],
       "firstSeenAt": "2026-11-06T09:15:05.899Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "aaff1e78fed6c9df1ebfc141",
@@ -8874,8 +8993,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-11-05T20:35:25.767Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "00369e0261f89c7b46fca524",
@@ -8893,8 +9012,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-05T20:35:25.767Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "25f99e87bbf953991335a00c",
@@ -9385,8 +9504,8 @@
         "绿城中国"
       ],
       "firstSeenAt": "2026-11-05T12:09:26.907Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "92c90dae1aa7413e3949acec",
@@ -9404,8 +9523,8 @@
         "绿城中国"
       ],
       "firstSeenAt": "2026-11-05T12:09:26.907Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "4045b00996366356371f5d9a",
@@ -9423,8 +9542,8 @@
         "中国海外发展"
       ],
       "firstSeenAt": "2026-11-05T12:09:26.907Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "6eb4c7266ab22e7d68bbebd3",
@@ -9442,8 +9561,8 @@
         "中国海外发展"
       ],
       "firstSeenAt": "2026-11-05T12:09:26.907Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "d2aec6ea9c08dece8107390b",
@@ -9461,8 +9580,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-05T12:09:26.907Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "aa842f7b99dbd230ae7f589a",
@@ -9480,8 +9599,8 @@
         "华润置地"
       ],
       "firstSeenAt": "2026-11-05T12:09:26.907Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "94c7665ddd0be846d7a4eab8",
@@ -9499,8 +9618,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-11-04T17:04:52.898Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "b6649e61804d7b491712de5a",
@@ -10043,8 +10162,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-04T17:04:52.898Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "fa92efd6ca8f4df940effb68",
@@ -10414,8 +10533,8 @@
         "越秀地产"
       ],
       "firstSeenAt": "2026-11-03T14:59:15.112Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "9a94dddc07715daebb016f11",
@@ -10450,8 +10569,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-11-02T23:25:07.367Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "2189007832293508b0c4a3e4",
@@ -10469,8 +10588,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-11-02T23:25:07.367Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "9e8bd5f97b69e34975f4662e",
@@ -10753,8 +10872,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-02T15:34:27.572Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "202470cc5e161d8c0b210e86",
@@ -10772,8 +10891,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-11-02T15:34:27.572Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "81fbe838650ff19482a12bf4",
@@ -10791,8 +10910,8 @@
         "建发房产"
       ],
       "firstSeenAt": "2026-11-02T15:34:27.572Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "a82facb3d543f4f568c12baf",
@@ -10810,8 +10929,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-11-02T15:34:27.572Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "46105cbaeed73b226997dd89",
@@ -10829,8 +10948,8 @@
         "龙湖集团"
       ],
       "firstSeenAt": "2026-11-02T15:34:27.572Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "9d10645474c28ed571e18b35",
@@ -10848,8 +10967,8 @@
         "中国海外发展"
       ],
       "firstSeenAt": "2026-11-02T15:34:27.572Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "9998247bea2fe1fe06a3ea2b",
@@ -10867,8 +10986,8 @@
         "保利置业"
       ],
       "firstSeenAt": "2026-11-02T15:34:27.572Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "830aa7b2434077277f3e7f91",
@@ -11483,8 +11602,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "c702b0dc0d39ebb71a4b2c7f",
@@ -11502,8 +11621,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "0b20e49e9d125491949fb6bd",
@@ -11521,8 +11640,8 @@
         "滨江集团"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "e70834d5719bd4917fe19577",
@@ -11540,8 +11659,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "67f12f05eec3861d79a1ea0c",
@@ -11559,8 +11678,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "0bdd5b61482de9b3b51ae6ce",
@@ -11578,8 +11697,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "31ae271217023dfae632f38d",
@@ -11597,8 +11716,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "732fa91a94b4a0646191ec9f",
@@ -11635,8 +11754,8 @@
         "绿地控股"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "1394f42c579d430516ba0860",
@@ -11654,8 +11773,8 @@
         "绿地控股"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "004e5d015d93b6d39b1ee7e7",
@@ -11673,8 +11792,8 @@
         "绿地控股"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "ad8ec412cbbca61eb0624b62",
@@ -11692,8 +11811,8 @@
         "绿地控股"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "d7f9640d3f2c9b9293077270",
@@ -11711,8 +11830,8 @@
         "绿地控股"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "ba9b03b81ed663f8433ad3fb",
@@ -11730,8 +11849,8 @@
         "金地集团"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "a73e06dbbb11da08a1d454e2",
@@ -11914,8 +12033,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-11-02T05:49:33.604Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "31c186e02e7374a188f98e60",
@@ -11933,8 +12052,8 @@
         "中国海外发展"
       ],
       "firstSeenAt": "2026-10-30T19:10:19.978Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "81d7168c46904866c07a5020",
@@ -11952,8 +12071,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-10-30T13:59:21.442Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "550f5afde08cefbca793e73f",
@@ -11971,8 +12090,8 @@
         "华润置地"
       ],
       "firstSeenAt": "2026-10-30T13:59:21.442Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "a20e96715e1c517f7b2b6fa2",
@@ -11990,8 +12109,8 @@
         "中国海外发展"
       ],
       "firstSeenAt": "2026-10-30T13:59:21.442Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "f638a5512dad372f402b8f82",
@@ -12117,8 +12236,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-10-29T20:11:50.151Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "37a962e1a8206813b4557c33",
@@ -12136,8 +12255,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-10-29T20:11:50.151Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "2850d571614fe359c51ae8e2",
@@ -12155,8 +12274,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-10-29T20:11:50.151Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "e7aa5f540b54d22098c8a075",
@@ -12174,8 +12293,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-10-29T20:11:50.151Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "8f4ee3947da1d460c48d2fc1",
@@ -12193,8 +12312,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-10-29T20:11:50.151Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "0d7d1b639b366a0726b6eeb8",
@@ -12212,8 +12331,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-10-29T20:11:50.151Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "703c156f34bb3651770dab7d",
@@ -12231,8 +12350,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-10-29T20:11:50.151Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "013cbea5e02cc2154778c212",
@@ -12250,8 +12369,8 @@
         "滨江集团"
       ],
       "firstSeenAt": "2026-10-29T20:11:50.151Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "358b8ac99250d82d6216b74e",
@@ -12269,8 +12388,8 @@
         "滨江集团"
       ],
       "firstSeenAt": "2026-10-29T20:11:50.151Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "7a649aec39b092e55d35e472",
@@ -12288,8 +12407,8 @@
         "滨江集团"
       ],
       "firstSeenAt": "2026-10-29T20:11:50.151Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "746a748905cfe4ab769c19a3",
@@ -12750,8 +12869,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-10-29T14:07:32.986Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "9c8c48efb814cccf581edc3c",
@@ -12769,8 +12888,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-10-29T14:07:32.986Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "5b36bdec7b1d52a0962a4e8b",
@@ -12788,8 +12907,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-10-29T14:07:32.986Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "5cf26db77918e4451bc7c5a1",
@@ -12807,8 +12926,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-10-29T14:07:32.986Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "3197a7c6a3bb3d52ea9777d4",
@@ -12826,8 +12945,8 @@
         "万科"
       ],
       "firstSeenAt": "2026-10-29T14:07:32.986Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "737499712c72c752f8f1f396",
@@ -12845,8 +12964,8 @@
         "越秀地产"
       ],
       "firstSeenAt": "2026-10-29T14:07:32.986Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "9a27891f3820fd6871202782",
@@ -12932,8 +13051,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-10-28T20:57:31.234Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "1a37cc079f7f164061fd7982",
@@ -12951,8 +13070,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-10-28T20:57:31.234Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "e607503dee7f9eced3b495bb",
@@ -12970,8 +13089,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-10-28T20:57:31.234Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "2c151433b69ca37f9c1220bf",
@@ -12989,8 +13108,8 @@
         "保利发展"
       ],
       "firstSeenAt": "2026-10-28T20:57:31.234Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "552057c979300572e9d8e31a",
@@ -13008,8 +13127,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-10-28T20:57:31.234Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "f7192d99eebb3acc33f152a8",
@@ -13027,8 +13146,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-10-28T20:57:31.234Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "3ed8f3f8e6770d6928867292",
@@ -13586,8 +13705,8 @@
         "中国海外发展"
       ],
       "firstSeenAt": "2026-10-28T08:17:43.342Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "7f2bcbb1e7d983fe45079502",
@@ -14182,8 +14301,8 @@
         "保利置业"
       ],
       "firstSeenAt": "2026-10-26T12:47:20.177Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "2ffe75152269e9f4e11c1625",
@@ -14201,8 +14320,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-10-26T12:47:20.177Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "7311981ded755e6630e68cd8",
@@ -14702,8 +14821,8 @@
         "绿地控股"
       ],
       "firstSeenAt": "2026-10-23T18:14:24.542Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "5a63f9b9cdd579fdf5c19c1f",
@@ -14721,8 +14840,8 @@
         "保利置业"
       ],
       "firstSeenAt": "2026-10-23T13:19:03.392Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "32fa76f7b6567e3cb9e2f205",
@@ -15050,8 +15169,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-10-22T13:42:53.073Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "85b884d26709749f689d6a7a",
@@ -15069,8 +15188,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-10-22T13:42:53.073Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "6c77a3d5d39f41cd98860dfb",
@@ -15088,8 +15207,8 @@
         "中国金茂"
       ],
       "firstSeenAt": "2026-10-22T13:42:53.073Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "bf0c3f92461f9456de31f33f",
@@ -15107,8 +15226,8 @@
         "招商蛇口"
       ],
       "firstSeenAt": "2026-10-22T13:42:53.073Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "902427b9c186271ebe8f4887",
@@ -15143,8 +15262,8 @@
         "华发股份"
       ],
       "firstSeenAt": "2026-10-21T18:32:42.367Z",
-      "lastSeenAt": "2026-12-06T03:52:58.271Z",
-      "collectedAt": "2026-12-06T03:52:58.271Z"
+      "lastSeenAt": "2026-12-06T13:14:15.033Z",
+      "collectedAt": "2026-12-06T13:14:15.033Z"
     },
     {
       "id": "fc25e74eefc46c6ad5679313",
@@ -16180,131 +16299,6 @@
       "firstSeenAt": "2026-10-20T14:56:51.823Z",
       "lastSeenAt": "2026-10-23T07:24:08.110Z",
       "collectedAt": "2026-10-23T07:24:08.110Z"
-    },
-    {
-      "id": "b70438303bfad00dc9e3846d",
-      "section": "company",
-      "topic": "万科",
-      "topicUrl": "https://www.cninfo.com.cn/new/commonUrl/pageOfSearch?url=disclosure/list/search",
-      "title": "万科五天内连借数笔贷款 融资渠道还有多少？",
-      "summary": "",
-      "url": "https://www.guandian.cn/article/20261020/615762.html",
-      "sourceId": "guandian-html-real-estate",
-      "sourceName": "观点网",
-      "sourceHome": "https://www.guandian.cn/",
-      "publishedAt": "2026-10-19T16:00:00.000Z",
-      "entities": [
-        "万科"
-      ],
-      "firstSeenAt": "2026-10-20T19:08:56.816Z",
-      "lastSeenAt": "2026-10-21T01:30:38.047Z",
-      "collectedAt": "2026-10-21T01:30:38.047Z"
-    },
-    {
-      "id": "c0a24734c4eee41a4c76d4e7",
-      "section": "company",
-      "topic": "万科",
-      "topicUrl": "https://www.cninfo.com.cn/new/commonUrl/pageOfSearch?url=disclosure/list/search",
-      "title": "万科物业重庆鹅岭峯进退账本 豪宅物管生意也不好做？",
-      "summary": "",
-      "url": "https://www.guandian.cn/article/20261020/615813.html",
-      "sourceId": "guandian-html-property",
-      "sourceName": "观点网",
-      "sourceHome": "https://www.guandian.cn/",
-      "publishedAt": "2026-10-19T16:00:00.000Z",
-      "entities": [
-        "万科"
-      ],
-      "firstSeenAt": "2026-10-21T07:27:41.864Z",
-      "lastSeenAt": "2026-10-23T13:19:03.392Z",
-      "collectedAt": "2026-10-23T13:19:03.392Z"
-    },
-    {
-      "id": "b381856a60ad979f106de118",
-      "section": "company",
-      "topic": "A股公告",
-      "topicUrl": "https://www.cninfo.com.cn/new/commonUrl/pageOfSearch?url=disclosure/list/search",
-      "title": "招商局蛇口工业区控股股份有限公司2026年面向专业投资者公开发行公司债券（第二期）发行结果公告",
-      "summary": "招商蛇口 001979",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-19/1225610389.PDF",
-      "sourceId": "cninfo-001979",
-      "sourceName": "巨潮",
-      "sourceHome": "https://www.cninfo.com.cn/new/commonUrl/pageOfSearch?url=disclosure/list/search",
-      "publishedAt": "2026-10-19T09:12:10.000Z",
-      "entities": [
-        "招商蛇口"
-      ],
-      "firstSeenAt": "2026-10-19T12:58:30.442Z",
-      "lastSeenAt": "2026-12-03T11:17:51.080Z",
-      "collectedAt": "2026-12-03T11:17:51.080Z"
-    },
-    {
-      "id": "285fbfc192a104bb8a24f5eb",
-      "section": "industry",
-      "topic": "行业趋势",
-      "topicUrl": "https://www.guandian.cn/",
-      "title": "国家统计局：1—9月全国房地产开发投资同比下降20.6%",
-      "summary": "",
-      "url": "https://www.cls.cn/detail/2507914",
-      "sourceId": "cls-html-home",
-      "sourceName": "财联社",
-      "sourceHome": "https://www.cls.cn/telegraph",
-      "publishedAt": "2026-10-19T06:04:51.854Z",
-      "entities": [],
-      "firstSeenAt": "2026-10-19T06:04:18.095Z",
-      "lastSeenAt": "2026-10-19T06:04:18.095Z",
-      "collectedAt": "2026-10-19T06:04:18.095Z"
-    },
-    {
-      "id": "0f4d151e6ec901dd85eb286a",
-      "section": "industry",
-      "topic": "中央政策",
-      "topicUrl": "https://www.guandian.cn/",
-      "title": "债券基金热到密集限购，广发领衔，多家同日收紧，债市顺风期还能走多远？",
-      "summary": "",
-      "url": "https://www.cls.cn/detail/2508146",
-      "sourceId": "cls-html-home",
-      "sourceName": "财联社",
-      "sourceHome": "https://www.cls.cn/telegraph",
-      "publishedAt": "2026-10-19T06:04:51.854Z",
-      "entities": [],
-      "firstSeenAt": "2026-10-19T06:04:18.095Z",
-      "lastSeenAt": "2026-10-19T06:04:18.095Z",
-      "collectedAt": "2026-10-19T06:04:18.095Z"
-    },
-    {
-      "id": "9703af86d9a3d69504e6cab9",
-      "section": "industry",
-      "topic": "销售/均价",
-      "topicUrl": "https://www.guandian.cn/",
-      "title": "国家统计局：9月份一线城市商品住宅销售价格环比继续上涨",
-      "summary": "",
-      "url": "https://www.cls.cn/detail/2507793",
-      "sourceId": "cls-html-home",
-      "sourceName": "财联社",
-      "sourceHome": "https://www.cls.cn/telegraph",
-      "publishedAt": "2026-10-19T06:04:51.853Z",
-      "entities": [],
-      "firstSeenAt": "2026-10-19T06:04:18.095Z",
-      "lastSeenAt": "2026-10-19T06:04:18.095Z",
-      "collectedAt": "2026-10-19T06:04:18.095Z"
-    },
-    {
-      "id": "2c8df524c60969c1c609f6ca",
-      "section": "industry",
-      "topic": "中央政策",
-      "topicUrl": "https://www.guandian.cn/",
-      "title": "财联社10月19日电，近日无公告拟减持的公司；润本股份、光大同创将迎来超五成以上解禁；资金避险需求升温，债基扎堆限购；联美控股公司及相关股东收到证监会立案告知书；发改委、能源局等部门在山西召开加快煤矿复产增产保供工作推进会；清新环境公司董事魏远涉嫌严重违纪违法，正接受纪律审查和监察调查；上周五纳指跌超2%，热门科技股普跌，存储、半导体纷纷下挫。",
-      "summary": "",
-      "url": "https://www.cls.cn/detail/2507825",
-      "sourceId": "cls-html-home",
-      "sourceName": "财联社",
-      "sourceHome": "https://www.cls.cn/telegraph",
-      "publishedAt": "2026-10-19T01:05:06.357Z",
-      "entities": [],
-      "firstSeenAt": "2026-10-19T01:04:32.471Z",
-      "lastSeenAt": "2026-10-19T01:04:32.471Z",
-      "collectedAt": "2026-10-19T01:04:32.471Z"
     }
   ]
 }
